@@ -5,5 +5,7 @@ class Solution(object):
             result += i
             if result == s:
                 return True
+            if len(result) >= len(s):
+                return False
 
         return False
